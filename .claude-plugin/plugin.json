@@ -1,0 +1,15 @@
+{
+  "name": "gift-picker",
+  "displayName": "Gift Picker",
+  "version": "0.1.0",
+  "description": "Gift ideas that fit the person and the budget. Tell Claude who the gift is for and anything you know, like age, interests, budget or occasion, and get 3 specific ideas with a one line reason and a typical price range each. Ask again for new ideas with no repeats.",
+  "author": { "name": "Gift Picker", "url": "https://askgiftpicker.com" },
+  "homepage": "https://askgiftpicker.com",
+  "repository": "https://github.com/gussdior/gift-picker-plugin",
+  "license": "MIT",
+  "keywords": ["gifts", "gift ideas", "shopping", "birthday", "christmas", "anniversary", "presents"],
+  "privacyPolicyUrl": "https://askgiftpicker.com/privacy",
+  "termsOfServiceUrl": "https://askgiftpicker.com/terms",
+  "supportUrl": "https://askgiftpicker.com/about",
+  "documentationUrl": "https://github.com/gussdior/gift-picker-plugin#readme"
+}

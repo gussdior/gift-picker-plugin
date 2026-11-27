@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gift-picker": {
+      "type": "http",
+      "url": "https://askgiftpicker.com/mcp"
+    }
+  }
+}
